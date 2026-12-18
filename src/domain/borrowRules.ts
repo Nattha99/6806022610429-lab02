@@ -88,8 +88,3 @@ export function removeItem(items: readonly Equipment[], id: number): Equipment[]
   return items.filter((item) => item.id !== id);
 }
 
-// ตัวช่วยของ Starter Kit: ฟังก์ชันที่ยังไม่ได้เขียนจะ throw ข้อความนี้ให้เห็นในผลเทส
-// เขียนครบทุกฟังก์ชันแล้ว typecheck จะเตือนว่า 'todo' ไม่ได้ใช้ ให้ลบฟังก์ชันนี้ทิ้ง
-function todo(task: string, ..._unused: unknown[]): never {
-  throw new Error(`ยังไม่ได้เขียน ${task}`);
-}
